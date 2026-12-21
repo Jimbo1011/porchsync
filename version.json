@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "3.1.3",
+  "versionCode": 30,
+  "versionName": "3.1.8",
   "apkUrl": "https://github.com/Jimbo1011/porchsync/releases/latest/download/PorchSync.apk",
   "releasePage": "https://jimbo1011.github.io/porchsync/",
-  "sha256": "b2d1c968a2b49a9d315b6a517d063603001af7f069fa1dbaa6aeb8551d64c534",
-  "sizeBytes": 2243982,
-  "buildDate": "2026-12-19 03:14 UTC",
-  "notes": "PorchSync v3.1.3 (Build 25): Winter Mode (AC & Eco disabled automatically), swapped zone heaters at -2.0\u00b0F (Door side -> Porch heater, My side -> Porch heater #2), Porch fan at +2.0\u00b0F, live Tuya Cloud Health Diagnostics (fixes false offline screen), Android 14/15 crash fix, and refreshed slate-obsidian UI."
+  "sha256": "f01d704025fc75df6963fa54f420b9ad83b582d70a92f5261342caad7f21ffe8",
+  "sizeBytes": 2246342,
+  "buildDate": "2026-12-21 07:41 UTC",
+  "notes": "PorchSync v3.1.8 (Build 30): Home Assistant backend support with automatic Tailscale/Home Wi-Fi failover, 4s/6s Tailscale timeouts, separated Door & My opposite-side heater zones, independent -1/+1 degree controls on every heater card, humidity compensation, and controller-first OTA version checks."
 }
