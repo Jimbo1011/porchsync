@@ -1,10 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "3.1.8",
+  "versionCode": 33,
+  "versionName": "3.1.11",
   "apkUrl": "https://github.com/Jimbo1011/porchsync/releases/latest/download/PorchSync.apk",
   "releasePage": "https://jimbo1011.github.io/porchsync/",
-  "sha256": "f01d704025fc75df6963fa54f420b9ad83b582d70a92f5261342caad7f21ffe8",
-  "sizeBytes": 2246342,
-  "buildDate": "2026-12-21 07:41 UTC",
-  "notes": "PorchSync v3.1.8 (Build 30): Home Assistant backend support with automatic Tailscale/Home Wi-Fi failover, 4s/6s Tailscale timeouts, separated Door & My opposite-side heater zones, independent -1/+1 degree controls on every heater card, humidity compensation, and controller-first OTA version checks."
+  "sha256": "4f93f18f9b6055017f8493d7692b6baa36271eb20dea872ce3285396fc232109",
+  "sizeBytes": 2265398,
+  "buildDate": "2026-12-22 07:04 UTC",
+  "notes": "PorchSync v3.1.11 (Build 33): Calibrated sensors and heaters to actual measured temperatures only (removed humidity offsets, synthetic blending, >3\u00b0F spike delay, and false heater lockout when cooling is off); eliminated placeholder 70\u00b0F/55\u00b0F readings before live telemetry; updated Software Update button to switch directly to Download & Install when an update is available."
 }
