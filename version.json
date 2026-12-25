@@ -1,10 +1,10 @@
 {
-  "versionCode": 35,
-  "versionName": "3.1.13",
+  "versionCode": 36,
+  "versionName": "3.1.14",
   "apkUrl": "https://github.com/Jimbo1011/porchsync/releases/latest/download/PorchSync.apk",
   "releasePage": "https://jimbo1011.github.io/porchsync/",
-  "sha256": "c85cb76004d7020980bf3e0b3771225d23e774e0cad274fad1b2f65c6d3d384a",
-  "sizeBytes": 2265386,
-  "buildDate": "2026-12-24 20:28 UTC",
-  "notes": "PorchSync v3.1.13 (Build 35): Updated Tailscale PC Server URL to http://100.107.201.88:8090 (auto-migrates saved 100.92.204.124 URL), added ourhouse-laptop-1.tail036c10.ts.net to network_security_config.xml, and switched backend to native Windows Smart Life Direct (tuya-device-sharing-sdk, no WSL2 needed)."
+  "sha256": "ed0f91532c57916f6736b36e94fc29ca6ad3b8bf6731ab0206f558268ce612ea",
+  "sizeBytes": 2265646,
+  "buildDate": "2026-12-25 17:08 UTC",
+  "notes": "PorchSync v3.1.14 (Build 36): Added -1/+1 degree stepper directly inside the Porch fan card (persists fanCoolDeltaF from +0.5°F to +8.0°F in ha_rules.json and SmartHomePrefs) and added native Smart Life Direct No-PC cloud automation support."
 }
