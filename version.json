@@ -1,10 +1,10 @@
 {
-  "versionCode": 36,
-  "versionName": "3.1.14",
+  "versionCode": 37,
+  "versionName": "3.1.15",
   "apkUrl": "https://github.com/Jimbo1011/porchsync/releases/latest/download/PorchSync.apk",
   "releasePage": "https://jimbo1011.github.io/porchsync/",
-  "sha256": "ed0f91532c57916f6736b36e94fc29ca6ad3b8bf6731ab0206f558268ce612ea",
-  "sizeBytes": 2265646,
-  "buildDate": "2026-12-25 17:08 UTC",
-  "notes": "PorchSync v3.1.14 (Build 36): Added -1/+1 degree stepper directly inside the Porch fan card (persists fanCoolDeltaF from +0.5°F to +8.0°F in ha_rules.json and SmartHomePrefs) and added native Smart Life Direct No-PC cloud automation support."
+  "sha256": "8b77037eeb4bbbcb805b3f49d8053d4f2911f7a3a566af3d9de87804b18b91c3",
+  "sizeBytes": 2265562,
+  "buildDate": "2026-12-26 04:54 UTC",
+  "notes": "PorchSync v3.1.15 (Build 37): Fixed real sensor staleness tracking & 15m failsafe cutoff, single-instance controller guard, Heat Storm native °F DPs, Contact Sensor door interlock, Air Conditioner IR mapping, Android fanCoolDeltaF two-way sync, MagicDNS + 192.168.1.129 Wi-Fi failover."
 }
